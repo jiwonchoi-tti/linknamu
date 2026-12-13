@@ -3,7 +3,7 @@ import ProfileHeader from "@/components/ProfileHeader";
 
 const profile = {
   name: "라떼띠",
-  bio: "라떼귀요미",
+  bio: "라떼 언니의 낭낭한 일상",
   imageSrc: "/channels4_profile.jpg",
 };
 
